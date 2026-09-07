@@ -1,6 +1,6 @@
 # focus
 
-A Claude Code skill that keeps the agent on the task you actually asked for.
+A skill that keeps the agent on the task you actually asked for.
 
 Frontier models tend to widen scope on their own: reading the whole repo, working
 on adjacent problems you never mentioned, and filling gaps with plausible guesses.
@@ -18,10 +18,14 @@ on adjacent problems you never mentioned, and filling gaps with plausible guesse
 ## Install
 
 ```
-git clone https://github.com/<username>/focus.git ~/.claude/skills/focus
+git clone https://github.com/lootr5858/focus.git
 ```
 
-Restart Claude Code, or start a new session.
+Add to the skills library for your agent platform
+```
+- claude code: ~/.claude/skills
+- codex: ~/.agents/skills
+```
 
 ## Use
 
